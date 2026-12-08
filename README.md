@@ -160,14 +160,18 @@ Subject to further development, validation and regulatory approval, the research
 
 ## Future Scope
 
-- Extension to larger and multi-storey buildings.
-- Enhanced environmental sensing capabilities.
-- Improved crowd estimation under realistic conditions.
-- Advanced evacuation route optimization.
-- Improved communication reliability and fault tolerance.
-- Dedicated emergency audio and notification infrastructure.
-- Integration with smart building management systems.
-- Real-world safety validation and performance evaluation.
+- **Scalability:** Extension to larger and multi-storey buildings with multiple emergency exits.
+- **Enhanced Environmental Sensing:** Integration of smoke, temperature and additional hazard detection sensors.
+- **Advanced Crowd Monitoring:** Improved AI-based crowd estimation under realistic environmental conditions.
+- **Intelligent Route Optimization:** Development of advanced algorithms for dynamic evacuation planning.
+- **Communication Reliability:** Improved network resilience, fault tolerance and backup communication mechanisms.
+- **Emergency Notification:** Integration of dedicated audio systems and automated alerts to security personnel.
+- **Commercial Advertising and Revenue Generation:** Utilization of addressable LED infrastructure for commercial advertisements, promotional displays and brand communication during normal building operations, creating potential additional revenue streams for building owners.
+- **Architectural and Decorative Lighting:** Repurposing the LED infrastructure for customizable decorative lighting, interactive visual effects and ambient illumination, enhancing the aesthetic appeal and technological sophistication of modern buildings.
+- **Dual-Purpose Smart Infrastructure:** Automatic transition from commercial and decorative lighting to emergency evacuation guidance upon hazard detection, with emergency functions taking absolute priority.
+- **Smart Building Integration:** Integration with existing building management and automation systems.
+- **Real-World Validation:** Comprehensive safety testing, performance evaluation and regulatory certification before commercial deployment.
+
 
 ## Engineering Skills Demonstrated
 
@@ -222,5 +226,16 @@ Additional materials may be released following academic publication and appropri
 ## Acknowledgements
 
 We sincerely acknowledge the guidance and support of Prof. S. S. Chiwande and the Department of Electronics and Telecommunication Engineering, Yeshwantrao Chavan College of Engineering, Nagpur, throughout the development of this project.
+
+## Contact & Connect
+
+**Prasenjeet Kaninde**  
+Electronics and Telecommunication Engineering  
+Yeshwantrao Chavan College of Engineering, Nagpur
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasenjeet-kaninde-01603534a)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prasenjeet-Dev)
+
 
 
